@@ -51,9 +51,9 @@ You're using a real-time voice changer on your PC, but your hands (or eyes) aren
 ## Setting it up
 
 1. **Start w-okada** on your PC and note the PC's **LAN IP** (and port, default `18888`).
-2. **Install the app** on your watch:
-   - Open the project in Android Studio and run it on the watch, **or**
-   - run `./gradlew installDebug` with the watch connected via wireless debugging.
+2. **Install the app** on your watch (connected via wireless debugging) — either:
+   - download the APK from the [latest release](https://github.com/ouor/w-okada-wear-remote/releases/latest) and run `adb install w-okada-remote-<version>-armeabi-v7a.apk`, **or**
+   - build from source: `./gradlew installDebug` (or open the project in Android Studio and run it on the watch).
 3. On the watch, **long-press for 5 seconds → Settings**, enter the PC's **IP and port**, tap **Test connection**, then **Save**.
 4. That's it — **spin the bezel** to browse, **tap** to apply.
 

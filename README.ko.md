@@ -51,9 +51,9 @@ PC에서 실시간 음성변환을 쓰는데, 손(또는 눈)이 키보드에 �
 ## 설정하기
 
 1. PC에서 **w-okada를 실행**하고 PC의 **LAN IP**(와 포트, 기본 `18888`)를 확인합니다.
-2. **앱을 워치에 설치**합니다:
-   - Android Studio에서 프로젝트를 열고 워치에서 실행, **또는**
-   - 워치를 무선 디버깅으로 연결한 뒤 `./gradlew installDebug`.
+2. **앱을 워치에 설치**합니다(무선 디버깅으로 연결) — 둘 중 하나:
+   - [최신 릴리스](https://github.com/ouor/w-okada-wear-remote/releases/latest)에서 APK를 받아 `adb install w-okada-remote-<버전>-armeabi-v7a.apk`, **또는**
+   - 소스에서 빌드: `./gradlew installDebug` (또는 Android Studio에서 프로젝트를 열어 워치에서 실행).
 3. 워치에서 **5초 길게 누르기 → 설정**으로 들어가 PC의 **IP·포트**를 입력하고 **연결 테스트** 후 **저장**.
 4. 끝 — **베젤을 돌려** 탐색하고 **탭해서** 적용하세요.
 
