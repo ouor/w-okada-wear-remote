@@ -10,6 +10,8 @@
     <string name="no_model">No model</string>
     <string name="tap_to_apply">Tap to apply</string>
     <string name="applied_now">✓ Applied</string>
+    <string name="disconnected_title">Can\'t reach server</string>
+    <string name="disconnected_hint">Long-press to open Settings</string>
 
     <!-- Settings -->
     <string name="settings_title">Settings</string>

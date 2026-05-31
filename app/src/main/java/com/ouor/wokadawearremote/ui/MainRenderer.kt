@@ -22,10 +22,13 @@ class MainRenderer(
 ) {
     private val connDot: TextView = root.findViewById(R.id.connDot)
     private val convDot: TextView = root.findViewById(R.id.convDot)
+    private val imageBox: View = root.findViewById(R.id.imageBox)
     private val avatar: ImageView = root.findViewById(R.id.avatar)
     private val modelName: TextView = root.findViewById(R.id.modelName)
     private val appliedBadge: TextView = root.findViewById(R.id.appliedBadge)
     private val metaText: TextView = root.findViewById(R.id.metaText)
+    private val disconnectedBox: View = root.findViewById(R.id.disconnectedBox)
+    private val msgServer: TextView = root.findViewById(R.id.msgServer)
 
     private val iconHandler = Handler(Looper.getMainLooper())
     private var shownIconSlot = Int.MIN_VALUE
@@ -45,9 +48,22 @@ class MainRenderer(
     }
 
     fun render(s: UiState) {
-        // 신호등: 연결(녹/적), 변환(녹/회)
+        // 신호등: 연결(녹/적), 변환(연결+ON 일 때만 녹, 그 외 회색)
         connDot.setTextColor(if (s.connected) GREEN else RED)
-        convDot.setTextColor(if (s.convOn) GREEN else GRAY_OFF)
+        convDot.setTextColor(if (s.connected && s.convOn) GREEN else GRAY_OFF)
+
+        // 서버를 찾을 수 없을 때: 안내 화면으로 전환
+        if (!s.connected) {
+            imageBox.visibility = View.GONE
+            metaText.visibility = View.GONE
+            disconnectedBox.visibility = View.VISIBLE
+            msgServer.text = s.server
+            updateIcon(-1, null) // 보류 중 아이콘 로드 취소
+            return
+        }
+        imageBox.visibility = View.VISIBLE
+        metaText.visibility = View.VISIBLE
+        disconnectedBox.visibility = View.GONE
 
         if (s.modelName == null) {
             modelName.setText(R.string.no_model)

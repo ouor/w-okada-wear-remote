@@ -150,7 +150,8 @@ class RemoteController(
                 isApplied = pos >= 0 && selectedSlotIndex == appliedSlotIndex,
                 convOn = !passThrough,
                 iconSlot = slot?.slotIndex ?: -1,
-                iconFile = slot?.iconFile?.takeIf { it.isNotBlank() }
+                iconFile = slot?.iconFile?.takeIf { it.isNotBlank() },
+                server = "${prefs.host}:${prefs.port}"
             )
         )
     }

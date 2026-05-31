@@ -13,5 +13,6 @@ data class UiState(
     val isApplied: Boolean,   // 선택 == 적용
     val convOn: Boolean,      // 변환 켜짐(=!passThrough)
     val iconSlot: Int,        // 현재 슬롯 인덱스(아이콘 URL용, 없으면 -1)
-    val iconFile: String?     // 아이콘 파일명(없으면 null)
+    val iconFile: String?,    // 아이콘 파일명(없으면 null)
+    val server: String        // 시도 중인 서버 주소(host:port) — 끊김 화면 표시용
 )

@@ -9,6 +9,8 @@
     <string name="no_model">모델 없음</string>
     <string name="tap_to_apply">탭하여 적용</string>
     <string name="applied_now">✓ 현재 적용중</string>
+    <string name="disconnected_title">서버를 찾을 수 없음</string>
+    <string name="disconnected_hint">5초 길게 눌러 설정 확인</string>
 
     <!-- 설정 -->
     <string name="settings_title">설정</string>
