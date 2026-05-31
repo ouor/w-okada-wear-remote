@@ -76,4 +76,4 @@ You're using a real-time voice changer on your PC, but your hands (or eyes) aren
 
 ## License
 
-Not yet specified — add a license (e.g. MIT) before publishing.
+[MIT](LICENSE) © 2026 ouor
