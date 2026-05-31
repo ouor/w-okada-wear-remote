@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">wearos-test</string>
+    <string name="hello_watch">Hello, Watch.</string>
+</resources>
