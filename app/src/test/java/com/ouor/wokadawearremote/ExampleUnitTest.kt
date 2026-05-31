@@ -1,4 +1,4 @@
-package com.ouor.wearos_test
+package com.ouor.wokadawearremote
 
 import org.junit.Test
 

@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "com.ouor.wearos_test"
+    namespace = "com.ouor.wokadawearremote"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -11,7 +11,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.ouor.wearos_test"
+        applicationId = "com.ouor.wokadawearremote"
         minSdk = 28
         targetSdk = 36
         versionCode = 1
@@ -39,6 +39,7 @@ dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
+    implementation(libs.okhttp)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)

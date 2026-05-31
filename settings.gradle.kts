@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "wearos-test"
+rootProject.name = "w-okada-wear-remote"
 include(":app")
